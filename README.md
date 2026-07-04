@@ -5,7 +5,7 @@ Welcome to my GitHub profile! I am a tech enthusiast passionate about **Web Deve
 ---
 
 ## 🔹 About Me
-- 🎓 Focused on **Machine Learning, AI, DevSecOps**
+- 🎓 Focused on **DevSecOps, MachineLearning, AI**
 - 🚀 Interested in **AI-driven solutions** and **data-powered decision making**
 - 🏆 Lover of efficiency: I value **time, money, and respect**
 - 👨‍👩‍👧 Family-oriented and goal-driven
