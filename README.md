@@ -45,6 +45,17 @@ I take software from commit to production, and keep it running: secure, monitore
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
+## Observability & monitoring
+
+If I can't see it, I can't run it. Every service I ship gets visibility from day one:
+
+- **Metrics**: Prometheus and Grafana for service and host health
+- **Traces**: OpenTelemetry and Tempo to follow a request across services
+- **Logs**: Loki, searchable next to metrics and traces in Grafana
+- **Also used**: Grafana Alloy, Uptime Kuma, Grafana k6 for load testing, New Relic, container health checks
+
+See it in action in [taskflow-app](https://github.com/Bhusan-Shrestha/taskflow-app).
+
 ## Security focus
 
 Practical, build-time security: container hardening, shrinking network exposure, least-privilege access, TLS at the edge and safe defaults.
