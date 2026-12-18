@@ -8,7 +8,7 @@
 
 <a href="https://bhusanshrestha.com.np"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=06283d" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/bhusan-shrestha/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:bhushanshrestha2060@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:its.bhusanshrestha@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://bhusanshrestha.com.np/Bhusan-Shrestha-Resume.pdf"><img src="https://img.shields.io/badge/Resume-070b16?style=for-the-badge&logo=readme&logoColor=38BDF8" alt="Resume"/></a>
 
 <br/><br/>
