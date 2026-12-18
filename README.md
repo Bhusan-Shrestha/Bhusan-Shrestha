@@ -1,19 +1,19 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:070b16,50:0e5a2f,100:2ee66b&text=Bhusan%20Shrestha&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=DevOps%20Engineer%20%C2%B7%20Security%20Mindset%20%C2%B7%20Full-Stack&descAlignY=58&descSize=18" alt="Bhusan Shrestha — DevOps Engineer, security mindset, full-stack"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:070b16,50:0c4a6e,100:38bdf8&text=Bhusan%20Shrestha&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=DevOps%20Engineer%20%C2%B7%20Security%20Mindset%20%C2%B7%20Full-Stack&descAlignY=58&descSize=18" alt="Bhusan Shrestha — DevOps Engineer, security mindset, full-stack"/>
 
-<a href="https://github.com/Bhusan-Shrestha"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=2EE66B&center=true&vCenter=true&width=700&lines=I+take+software+from+commit+to+production;and+keep+it+running.;Secure.+Monitored.+Rolled+back+when+it+breaks." alt="Typing animation"/></a>
+<a href="https://github.com/Bhusan-Shrestha"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=I+take+software+from+commit+to+production;and+keep+it+running.;Secure.+Monitored.+Rolled+back+when+it+breaks." alt="Typing animation"/></a>
 
 <br/>
 
-<a href="https://bhusanshrestha.com.np"><img src="https://img.shields.io/badge/Portfolio-2EE66B?style=for-the-badge&logo=googlechrome&logoColor=03240f" alt="Portfolio"/></a>
+<a href="https://bhusanshrestha.com.np"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=06283d" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/bhusan-shrestha/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:bhushanshrestha2060@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://bhusanshrestha.com.np/Bhusan-Shrestha-Resume.pdf"><img src="https://img.shields.io/badge/Resume-070b16?style=for-the-badge&logo=readme&logoColor=2EE66B" alt="Resume"/></a>
+<a href="https://bhusanshrestha.com.np/Bhusan-Shrestha-Resume.pdf"><img src="https://img.shields.io/badge/Resume-070b16?style=for-the-badge&logo=readme&logoColor=38BDF8" alt="Resume"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Bhusan-Shrestha&color=2ee66b&style=flat-square&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=Bhusan-Shrestha&color=38bdf8&style=flat-square&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
@@ -95,7 +95,7 @@ Docs, runbooks and a rollback path, so your team can run it without me.
 <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white"/>
 <img src="https://img.shields.io/badge/Loki-F5A800?style=flat-square&logo=grafana&logoColor=black"/>
 <img src="https://img.shields.io/badge/Tempo-F46800?style=flat-square&logo=grafana&logoColor=white"/>
-<img src="https://img.shields.io/badge/Uptime_Kuma-5CDD8B?style=flat-square&logo=uptimekuma&logoColor=black"/>
+<img src="https://img.shields.io/badge/Uptime_Kuma-7DD3FC?style=flat-square&logo=uptimekuma&logoColor=black"/>
 <br/>
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
@@ -128,14 +128,14 @@ Practical, build-time security: container hardening, shrinking network exposure,
 ## 📈 GitHub stats
 
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Bhusan-Shrestha&show_icons=true&hide_border=true&bg_color=0e1527&title_color=2ee66b&icon_color=38bdf8&text_color=e9eefa" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhusan-Shrestha&layout=compact&hide_border=true&bg_color=0e1527&title_color=2ee66b&text_color=e9eefa" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Bhusan-Shrestha&show_icons=true&hide_border=true&bg_color=0e1527&title_color=38bdf8&icon_color=7dd3fc&text_color=e9eefa" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhusan-Shrestha&layout=compact&hide_border=true&bg_color=0e1527&title_color=38bdf8&text_color=e9eefa" alt="Top languages"/>
 <br/>
-<img src="https://streak-stats.demolab.com?user=Bhusan-Shrestha&hide_border=true&background=0e1527&ring=2ee66b&fire=2ee66b&currStreakLabel=2ee66b&sideLabels=97a5c4&currStreakNum=e9eefa&sideNums=e9eefa&dates=97a5c4" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=Bhusan-Shrestha&hide_border=true&background=0e1527&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=97a5c4&currStreakNum=e9eefa&sideNums=e9eefa&dates=97a5c4" alt="GitHub streak"/>
 </div>
 
 ## 📫 Let's talk
 
 Recruiters, hiring managers and clients: the fastest way to reach me is the **[contact section of my portfolio](https://bhusanshrestha.com.np/#contact)**. I reply within a day.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:2ee66b,50:0e5a2f,100:070b16&section=footer" alt=""/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:38bdf8,50:0c4a6e,100:070b16&section=footer" alt=""/>
